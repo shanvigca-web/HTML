@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>🎒🧸🎀🍓✨🌸 The Magic Backpack (JS Array)</h1>
+    <div class="box" id="output"></div>
+    <script>
+        let backpack = {"Notebook", "pencil", "Water Bottle", "Apple"};
+
+        let screen = document.getElementsById("output");
+        screen.innerHTML += "<p>" + backpack + "<p>";
+
+        screen.innerHTML += "<h2>2. Checking Index Positions:</h2>";
+        screen.innerHTML += "<p>First item: <b>" + backpack[0] + "</b></p>";
+        screen.innerHTML += "<p>Third item: <b>" + backpack[2] + "</b></p>";
+
+         screen.innerHTML += "<h3>3. Total Items(.length):</h2>";
+         screen.innerHTML += "<p>Court: <b>" + backpack.length + "items</b></p>";
+
+         backpack[3] = "Sandwich";
+         screen.innerHTML += "<p>" + backpack + "</p>";
+    </script>
+</body>
+</html>
