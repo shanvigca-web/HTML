@@ -9,9 +9,9 @@
     <h1>🎒🧸🎀🍓✨🌸 The Magic Backpack (JS Array)</h1>
     <div class="box" id="output"></div>
     <script>
-        let backpack = {"Notebook", "pencil", "Water Bottle", "Apple"};
+        let backpack = ["Notebook", "pencil", "Water Bottle", "Apple"];
 
-        let screen = document.getElementsById("output");
+        let screen = document.getElementById("output");
         screen.innerHTML += "<p>" + backpack + "<p>";
 
         screen.innerHTML += "<h2>2. Checking Index Positions:</h2>";
@@ -22,7 +22,21 @@
          screen.innerHTML += "<p>Court: <b>" + backpack.length + "items</b></p>";
 
          backpack[3] = "Sandwich";
+         screen.innerHTML += "<h2>4. Swapped Index [3] to sandwich:</h2>";
          screen.innerHTML += "<p>" + backpack + "</p>";
+
+         backpack.push("Torch");
+         screen.innerHTML += "<h2>5. Added 'Torch' with .push():</h2>";
+         screen.innerHTML += "<p>" + backpack + "</p>";
+
+         backpack.pop();
+         screen.innerHTML += "<h2>6. Removed last item with .pop():</h2>";
+         screen.innerHTML += "<p>" + backpack + "</p>";
+         
+         screen.innerHTML += "<h2>7. Unpacking with a 'for' Loop:</h2>";
+         for (let i = 0; i < backpack.length; i++) {
+            screen.innerHTML += "Slot " + i + ": " + backpack[i] + "<br>";
+         }
     </script>
 </body>
 </html>
